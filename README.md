@@ -304,6 +304,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[AnkiConnect](https://github.com/spacholski1225/anki-connect-mcp)** - AnkiConnect MCP server for interacting with Anki via AnkiConnect.
 - **[any-chat-completions-mcp](https://github.com/pyroprompts/any-chat-completions-mcp)** - Chat with any other OpenAI SDK Compatible Chat Completions API, like Perplexity, Groq, xAI and more
 - **[APISIX-MCP](https://github.com/api7/apisix-mcp)** - APISIX Model Context Protocol (MCP) server is used to bridge large language models (LLMs) with the APISIX Admin API, supporting querying and managing all resources in [Apache APISIX](https://github.com/apache/apisix).
+- **[APIzone](https://github.com/HappyMealSteak/apizone-mcp)** - Independent, real-time status monitoring for 200+ popular APIs (Stripe, OpenAI, AWS, GitHub, Twilio, and more). Ask "is X down right now?", check several dependencies at once, or look up 24h/7d/30d/90d uptime — from APIzone's own synthetic probes, not vendor status pages. Hosted Streamable-HTTP, read-only, no auth: `https://apizone.io/api/mcp`.
 - **[Apple Notes](https://github.com/RafalWilinski/mcp-apple-notes)** - Talk with your Apple Notes
 - **[Apple Shortcuts](https://github.com/recursechat/mcp-server-apple-shortcuts)** - An MCP Server Integration with Apple Shortcuts
 - **[AutoGen documentation](https://github.com/sykuang/mcp-autogen-doc)** - A Model Context Protocol (MCP) server that provides AI assistants with the ability to search and retrieve Microsoft AutoGen documentation.
